@@ -1,6 +1,6 @@
 # Finance app landing page
 
-A landing page for a finance app, built from a design at a fixed 1440px width. It is best viewed on a desktop screen.
+A landing page for a finance app, built from a 1440px design and adapted for tablet and mobile.
 
 **Live demo:** https://marwan-mostafa.github.io/App-landing-page-finance/
 
@@ -8,6 +8,7 @@ A landing page for a finance app, built from a design at a fixed 1440px width. I
 
 - Building a long page from a design
 - Custom fonts as Tailwind theme values
+- Adapting a fixed-width layout to small screens (`responsive.css`)
 
 ## Built with
 

@@ -1,0 +1,417 @@
+/* The design is laid out at a fixed 1440px. Below that width, this file puts
+   the same content back into normal flow. These rules are not in a cascade
+   layer, so they override the Tailwind utilities. */
+
+.cta-copy {
+    display: none;
+}
+
+@media (width >= 1440px) {
+    body {
+        margin-inline: auto;
+    }
+}
+
+@media (width < 1440px) {
+    body {
+        display: block;
+        width: auto;
+        height: auto;
+        padding: 0 clamp(20px, 5vw, 64px) 48px;
+        overflow-x: clip;
+    }
+
+    svg {
+        max-width: 100%;
+        height: auto;
+    }
+
+    /* Header */
+    .site-header {
+        position: static;
+        width: auto;
+        height: auto;
+        gap: 16px;
+        flex-wrap: wrap;
+        margin: 20px 0 0;
+    }
+
+    .site-header > div {
+        width: auto;
+        height: auto;
+    }
+
+    .brand-nav {
+        display: contents;
+    }
+
+    .site-header > div:last-child {
+        order: 2;
+    }
+
+    .site-header button {
+        width: auto;
+        height: 44px;
+        padding: 0 20px;
+    }
+
+    .nav-items {
+        order: 3;
+        width: 100%;
+        height: auto;
+        gap: 8px 20px;
+        flex-wrap: wrap;
+        font-size: 16px;
+    }
+
+    .nav-items > div {
+        width: auto;
+    }
+
+    /* Hero */
+    main {
+        position: relative;
+        display: grid;
+        gap: 40px;
+        padding-top: 40px;
+    }
+
+    .hero-copy {
+        position: relative;
+        min-width: 0;
+    }
+
+    .hero-copy > h1,
+    .hero-copy > p,
+    .hero-actions {
+        position: relative;
+        inset: auto;
+        width: auto;
+        height: auto;
+    }
+
+    .hero-copy > h1 {
+        font-size: clamp(36px, 5.2vw, 64px);
+        line-height: 1.05;
+    }
+
+    .hero-copy > p {
+        margin-top: 20px;
+        max-width: 638px;
+    }
+
+    .hero-actions {
+        z-index: 4;
+        justify-content: flex-start;
+        flex-wrap: wrap;
+        gap: 16px 24px;
+        margin-top: 28px;
+    }
+
+    .hero-copy > .ellips {
+        top: 0;
+        left: 20%;
+        max-width: 60%;
+    }
+
+    .hero-glow {
+        display: none;
+    }
+
+    .ribbon {
+        position: relative;
+        container-type: inline-size;
+        width: 100%;
+        max-width: 551px;
+        aspect-ratio: 551 / 427;
+        margin-top: 32px;
+    }
+
+    .ribbon > p {
+        top: 55.6%;
+        left: 0;
+        width: 16.2cqw;
+        height: 19.4cqw;
+        font-size: 19.3cqw;
+        line-height: 1;
+    }
+
+    .ribbon > div {
+        top: 0;
+        left: 6.8%;
+        width: 93.2%;
+        height: auto;
+    }
+
+    .hero-phones {
+        position: relative;
+        width: 100%;
+        max-width: 560px;
+        aspect-ratio: 720 / 878;
+        margin-inline: auto;
+    }
+
+    .hero-phones svg {
+        width: 100%;
+        overflow: visible;
+    }
+
+    .phone-front {
+        top: 0;
+        right: auto;
+        left: 0;
+        width: 66.1%;
+    }
+
+    .phone-back {
+        top: 8.3%;
+        left: 16.9%;
+        width: 79.4%;
+    }
+
+    .phone-side {
+        top: 14.4%;
+        right: auto;
+        left: 33.9%;
+        width: 66.1%;
+    }
+
+    .rings {
+        display: none;
+    }
+
+    /* Sections */
+    .content {
+        position: static;
+        width: auto;
+        height: auto;
+    }
+
+    .content :is(div, p, h2) {
+        width: auto;
+        height: auto;
+    }
+
+    .content h2 {
+        font-size: clamp(32px, 4.6vw, 48px);
+        line-height: 1.05;
+    }
+
+    .feature {
+        display: grid;
+        left: auto;
+        gap: 24px;
+        margin-top: 72px;
+    }
+
+    .feature > div {
+        min-width: 0;
+        justify-content: flex-start;
+        gap: 24px;
+    }
+
+    .feature > div:not(.device) div {
+        justify-content: flex-start;
+        gap: 12px;
+    }
+
+    .feature-reverse > .device {
+        order: -1;
+    }
+
+    .content .device {
+        position: relative;
+        width: 100%;
+        max-width: 560px;
+        aspect-ratio: 1;
+        margin-inline: auto;
+        justify-content: center;
+    }
+
+    .content .device svg {
+        width: 100%;
+    }
+
+    .content .device-phone {
+        top: 8.3%;
+        left: 8.9%;
+        width: 62.5%;
+    }
+
+    .content .device-rings {
+        inset: 0;
+    }
+
+    .content .device-card {
+        top: 32.9%;
+        right: auto;
+        left: 35.8%;
+        width: 36.4%;
+    }
+
+    .testimonial {
+        left: auto;
+        margin-top: 72px;
+    }
+
+    .testimonial-body {
+        display: grid;
+        justify-items: center;
+        gap: 24px;
+        margin-top: 24px;
+    }
+
+    .testimonial-body > svg {
+        width: 100%;
+        max-width: 560px;
+    }
+
+    .testimonial-body > div {
+        gap: 20px;
+        max-width: 560px;
+    }
+
+    .faq {
+        left: auto;
+        gap: 32px;
+        margin-top: 72px;
+    }
+
+    .faq-grid {
+        gap: 16px;
+        grid-template-columns: minmax(0, 1fr);
+    }
+
+    .faq-grid > div {
+        padding: 28px 24px;
+    }
+
+    .faq-grid > div > div {
+        gap: 12px;
+        width: 100%;
+    }
+
+    .faq-grid p:first-child {
+        font-size: 24px;
+        line-height: 1.1;
+    }
+
+    /* The banner text is drawn inside the SVG and is too small to read when
+       it is scaled down, so it is replaced with real text. */
+    .cta {
+        position: relative;
+        inset: auto;
+        margin-top: 72px;
+        overflow: hidden;
+        border-radius: 8px;
+        background: black;
+        color: white;
+    }
+
+    .cta-copy {
+        position: relative;
+        z-index: 1;
+        display: flex;
+        flex-direction: column;
+        align-items: flex-start;
+        gap: 16px;
+        padding: 40px 24px 16px;
+    }
+
+    .cta-copy h2 {
+        font-size: clamp(32px, 4.6vw, 48px);
+        line-height: 1.05;
+    }
+
+    .cta-copy p {
+        max-width: 420px;
+        font-size: 18px;
+        line-height: 28px;
+        opacity: 0.7;
+    }
+
+    .cta-copy button {
+        padding: 16px 28px;
+        border-radius: 4px;
+        background: white;
+        color: black;
+        cursor: pointer;
+    }
+
+    .cta-art-text {
+        display: none;
+    }
+
+    /* Show only the right-hand side of the artwork, where the phones are. */
+    .cta > svg {
+        width: 210%;
+        max-width: none;
+        margin-left: -110%;
+    }
+}
+
+/* One column: close the gap under the hero phones and alternate the FAQ colours down the list. */
+@media (width < 768px) {
+    .hero-phones {
+        margin-bottom: -56px;
+    }
+
+    .faq-grid > :nth-child(3) {
+        background: #ff5555;
+        color: white;
+    }
+
+    .faq-grid > :nth-child(4) {
+        background: none;
+    }
+
+    .faq-grid > :nth-child(4) div {
+        color: black;
+    }
+}
+
+@media (768px <= width < 1440px) {
+    .nav-items {
+        order: 1;
+        flex: 1;
+        width: auto;
+        margin-left: 16px;
+        font-size: 18px;
+    }
+
+    main {
+        grid-template-columns: repeat(2, minmax(0, 1fr));
+        align-items: start;
+        gap: 32px;
+    }
+
+    .feature {
+        grid-template-columns: repeat(2, minmax(0, 1fr));
+        align-items: center;
+        gap: 48px;
+    }
+
+    .feature-reverse > .device {
+        order: 0;
+    }
+
+    .testimonial-body {
+        grid-template-columns: repeat(2, minmax(0, 1fr));
+        align-items: center;
+        gap: 48px;
+    }
+
+    .faq-grid {
+        grid-template-columns: repeat(2, minmax(0, 1fr));
+    }
+
+    .cta {
+        display: grid;
+        grid-template-columns: repeat(2, minmax(0, 1fr));
+        align-items: center;
+    }
+
+    .cta-copy {
+        padding: 40px 0 40px 48px;
+    }
+}
